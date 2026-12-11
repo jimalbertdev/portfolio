@@ -12,6 +12,8 @@ const Cases = lazy(() => import('./pages/Cases').then((module) => ({ default: mo
 
 const Tools = lazy(() => import('./pages/Tools').then((module) => ({ default: module.Tools })))
 
+const Brief = lazy(() => import('./pages/Brief').then((module) => ({ default: module.Brief })))
+
 const basename = import.meta.env.BASE_URL.replace(/\/$/, '') || '/'
 
 export default function App() {
@@ -26,6 +28,14 @@ export default function App() {
             element={
               <Suspense fallback={<div className="min-h-screen bg-ink-950" />}>
                 <Cases />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/brief"
+            element={
+              <Suspense fallback={<div className="min-h-screen bg-ink-950" />}>
+                <Brief />
               </Suspense>
             }
           />

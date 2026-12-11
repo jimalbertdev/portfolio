@@ -349,3 +349,7 @@
 [data-theme='light'] .group:hover [class~="group-hover:text-accent-300"] {
   color: #047857;
 }
+
+[data-theme='light'] [class~="border-white/20"] {
+  border-color: rgba(15, 23, 42, 0.2);
+}

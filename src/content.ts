@@ -29,6 +29,7 @@ export const nav = {
   services: { es: 'Servicios', en: 'Services' },
   cases: { es: 'Casos', en: 'Work' },
   tools: { es: 'Herramientas', en: 'Tools' },
+  brief: { es: 'Brief de proyecto', en: 'Project brief' },
   lab: { es: 'Lab', en: 'Lab' },
   about: { es: 'Sobre mí', en: 'About' },
   contact: { es: 'Contacto', en: 'Contact' },

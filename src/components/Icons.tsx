@@ -79,6 +79,31 @@ export function Clock(props: IconProps) {
   )
 }
 
+export function Copy(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" {...strokeProps} {...props}>
+      <rect x="9" y="9" width="11" height="11" rx="2" />
+      <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+    </svg>
+  )
+}
+
+export function Plus(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" {...strokeProps} {...props}>
+      <path d="M12 5v14M5 12h14" />
+    </svg>
+  )
+}
+
+export function Trash(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" {...strokeProps} {...props}>
+      <path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2m2 0-1 15a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1L6 6m4 5v6m4-6v6" />
+    </svg>
+  )
+}
+
 export function Check(props: IconProps) {
   return (
     <svg viewBox="0 0 24 24" {...strokeProps} {...props}>

@@ -553,6 +553,12 @@ export function Home() {
                     ? 'Abierto a roles full-time remotos y proyectos freelance selectos. Zona horaria UTC-4, con solapamiento con EE.UU. y Europa.'
                     : 'Open to full-time remote roles and selected freelance projects. UTC-4 timezone, with overlap for the US and Europe.'}
                 </p>
+                <Link to="/brief" className="btn-secondary mt-4 w-full justify-center">
+                  {language === 'es'
+                    ? '¿Necesitas una web? Completa el brief'
+                    : 'Need a website? Fill out the brief'}
+                  <ArrowUpRight className="h-4 w-4" />
+                </Link>
               </div>
             </Reveal>
 
